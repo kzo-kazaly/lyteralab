@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ru" data-theme="dark">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Литера Lab</title>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="#home">
+    <svg viewBox="0 0 64 46" aria-hidden="true"><path d="M32 10C24 3 13 2 4 5v34c9-3 20-2 28 4 8-6 19-7 28-4V5C51 2 40 3 32 10Z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M32 10v33M11 13q8-1 15 3M11 21q8-1 15 3M11 29q8-1 15 3M53 13q-8-1-15 3M53 21q-8-1-15 3M53 29q-8-1-15 3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    <span>Литера<br>Lab</span></a>
+  <nav id="nav" aria-label="Разделы"></nav>
+  <div class="tools">
+    <div class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="q" type="search" placeholder="Поиск…" aria-label="Поиск произведения или автора" autocomplete="off"><div id="found" class="found" hidden></div></div>
+    <button id="theme" class="theme" type="button" aria-label="Переключить светлую и тёмную тему"><span class="sun" aria-hidden="true">☀</span><span class="moon" aria-hidden="true">☾</span></button>
+  </div>
+</header>
+<main id="app"></main>
+<footer class="noprint">Литера Lab · Учись. Читай. Исследуй. Проверь себя.</footer>
+<script src="data.js"></script>
+<script src="content.js"></script>
+<script src="ai.js"></script>
+<script src="app.js"></script>
+</body></html>
